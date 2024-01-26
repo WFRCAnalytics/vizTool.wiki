@@ -4,6 +4,10 @@ How much data is in the TDM? If you put all the data from just one scenario run 
 
 So of course, either we need a very tall storage unit to put all this paper, or we need a highly-sophisticated modular app to display results and analysis in an easy-to-use way. Can you tell which one we picked?
 
+# Download the vizTool
+
+Go to the 'releases' section of the wiki, and pick the version you wish to download.
+
 # How to use v24.1 with your v9.0.0 models
 
 The steps will be added here.
