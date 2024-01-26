@@ -1,5 +1,3 @@
-Welcome to the TDM-vizTool wiki!
-
 # Purpose and Need
 
 How much data is in the TDM? If you put all the data into MS Excel spreadsheet and printed it out on 8.5" x 11" paper and stacked it up, it would reach the height of a 24-story building. If, instead you spread the pages out
