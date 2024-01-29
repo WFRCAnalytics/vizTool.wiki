@@ -8,13 +8,23 @@ So of course, either we need a very tall storage unit to store all this paper, o
 
 Go to the 'releases' section of the repository, and pick the version you wish to download.
 
-# How to use v24.1 with your v9.0.0 models
+# How to use v24.1-beta with your v9.0.0 models
 
-The steps will be added here.
+Version 9.1 is expected to prepare the data for this tool. Until then, contact Bill to get your data from your models into the correct format to be used in the tool.
+
+# What's Coming...
+
+User groups
+
+# Next Steps
+
+Provide feedback... Consider yourself a beta tester.
+
+Data explorer... not authoritative answer.
+
 
 # Entities, Attributes, and Versions
 
-This is currently bein
 
 |Entity                        |Attribute           |Initial Release Version|Last Update            |Details                |
 |------------------------------|--------------------|-----------------------|-----------------------|-----------------------|
