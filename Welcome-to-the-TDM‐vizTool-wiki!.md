@@ -8,7 +8,7 @@ So of course, either we need a very tall storage unit to store all this paper, o
 
 Go to the 'releases' section of the repository, and pick the version you wish to download.
 
-# How to use v24.2.7-beta with your v9.0.0 models
+# How to use the beta version with your v9.0.0 models
 
 Version 9.1 is expected to prepare the data for this tool. Until then, contact Bill to get your data from your models into the correct format to be used in the tool.
 
@@ -58,7 +58,7 @@ Remember this is a data explorer... not an authoritative answer.
  - vizMap - Added text detailing selected filter options as subtitle to chart
  - Added hover info text
 
-# New in v24.2.7
+# New in v24.2.8
  - Equity Focus Areas added as aggregator in config.json and related geojsons
  - vizSidebar - added check/uncheck all toggle for checkbox filters with more than 5 options
  - vizSidebar - added subaggregator selection for long lists of aggregators
