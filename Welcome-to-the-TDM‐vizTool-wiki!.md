@@ -56,8 +56,9 @@ Provide feedback... Consider yourself a beta tester.
 Remember this is a data explorer... not an authoritative answer.
 
 # New in v24.2.12
- - vizMap - Added text detailing selected filter options as subtitle to chart
+ - vizMap - Added title and text detailing selected filter options as subtitle to chart
  - Added hover info text above attribute selector
+ - Put legend into collapsible widget
 
 # New in v24.2.8
  - Equity Focus Areas added as aggregator in config.json and related geojsons
