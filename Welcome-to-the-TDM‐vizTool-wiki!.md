@@ -16,17 +16,32 @@ Version 9.1 is expected to prepare the data for this tool. Until then, contact B
 
 The following wrap-up items will be finished in Phase 1 of the vizTool:
 
+**General**
+- Scenario selector enhancements
+
 **Road Trends**
 - Vehicle-hours of delay
 - Centerline miles
+- Add Summary Geographies:
+  - Truck Routes
 
 **Transit Segments**
 - Number of routes
 - Buses per hour
 - Travel speed
+- Transit route name/filter enhancements
 
 **Transit Trends**
 - Travel time
+- Transit route name/filter enhancements
+
+**Zone Mode Person Trips**
+- Add divide by functionality to get shares
+- For auto trips, add filter for drive-alone, 2-people, 3+-people
+
+**Access to Opportunity**
+- Add aggregation to multiple geographies
+- Add vizTrends view
 
 # Potential Items in Phase 2
 - Transit stop map with boardings and alightings
