@@ -21,6 +21,7 @@ The following wrap-up items will be finished in Phase 1 of the vizTool:
 - Add segment summary geography: Truck Routes
 - Add segment summary geography: GIS-ID
 - Add zone summary geography: Small Areas
+- vizMap: Fix popup
 
 **Road Trends**
 - Vehicle-hours of delay
