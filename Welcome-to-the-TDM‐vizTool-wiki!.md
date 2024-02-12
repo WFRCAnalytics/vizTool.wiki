@@ -12,8 +12,25 @@ Go to the 'releases' section of the repository, and pick the version you wish to
 
 Version 9.1 is expected to prepare the data for this tool. Until then, contact Bill to get your data from your models into the correct format to be used in the tool.
 
-# What's Coming...
+# Wrap up items...
 
+The following wrap-up items will be finished in Phase 1 of the vizTool:
+
+**Road Trends**
+- Vehicle-hours of delay
+- Centerline miles
+
+**Transit Segments**
+- Number of routes
+- Buses per hour
+- Travel speed
+
+**Transit Trends**
+- Travel time
+
+# Potential Items in Phase 2
+- Transit stop map with boardings and alightings
+- Ridership trends... different from boardings trends this would be trips-based
 
 # Next Steps
 
@@ -21,12 +38,20 @@ Provide feedback... Consider yourself a beta tester.
 
 Remember this is a data explorer... not an authoritative answer.
 
+# New in v24.2.12
+ - vizMap - Added text detailing selected filter options as subtitle to chart
+ - Added hover info text
+
 # New in v24.2.7
  - Equity Focus Areas added as aggregator in config.json and related geojsons
- - vizSidebar - add check/uncheck all toggle for checkbox filters with more than 5 options
- - vizSidebar - Subaggregator selection for long lists of aggregators
- - vizTrend - chart mode option to pick values, percent change, or absolute change
- - vizTrend - add y-axis title to chart
+ - vizSidebar - added check/uncheck all toggle for checkbox filters with more than 5 options
+ - vizSidebar - added subaggregator selection for long lists of aggregators
+ - vizTrend - added chart mode option to pick values, percent change, or absolute change
+ - vizTrend - added y-axis title to chart
+ - vizTrend - added text detailing selected filter options as subtitle to chart
+ - vizTrend - replaced district #s with names
+ - Changed zonal city aggregation to CITY_UGRC (will replace in future)
+ - Indented modes to reveal subtotal structure
 
 # What's in v24.1
  - Roadway Segments (lanes, volumes, speeds, V/Cs)
