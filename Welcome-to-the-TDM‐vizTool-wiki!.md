@@ -24,9 +24,12 @@ The following wrap-up items will be finished in Phase 1 of the vizTool:
 - vizMap: Fix popup
 - vizMap: Fix percent change
 
+**Road Segments**
+Max V/C into Voyager
+
 **Road Trends**
-- Vehicle-hours of delay (Chris)
-- Centerline miles (Chris)
+- Vehicle-hours of delay
+- Centerline miles
 
 **Transit Segments**
 - Number of routes
