@@ -18,7 +18,7 @@ The following wrap-up items will be finished in Phase 1 of the vizTool:
 
 **General**
 - Scenario selector enhancements
-- Add segment summary geography: Truck Routes, freight corridors (Suzie)
+- Add segment summary geography: Truck Routes, freight corridors
 - Add segment summary geography: RTP Projects GIS-ID (85-90% of projects).... SEGID, GISID, PROJECTID
 - Add zone summary geography: Small Areas
 - vizMap: Fix popup
