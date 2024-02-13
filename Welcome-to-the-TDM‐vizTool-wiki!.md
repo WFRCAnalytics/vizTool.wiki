@@ -25,7 +25,7 @@ The following wrap-up items will be finished in Phase 1 of the vizTool:
 - vizMap: Fix percent change
 
 **Road Segments**
-Max V/C into Voyager
+- Max V/C into Voyager
 
 **Road Trends**
 - Vehicle-hours of delay
