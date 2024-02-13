@@ -59,12 +59,12 @@ Provide feedback... Consider yourself a beta tester.
 
 Remember this is a data explorer... not an authoritative answer.
 
-# New in v24.2.12
+# What's New in v24.2.12
  - vizMap - Added title and text detailing selected filter options as subtitle to chart
  - Added hover info text above attribute selector
  - Put legend into collapsible widget
 
-# New in v24.2.8
+# What's New in v24.2.8
  - Equity Focus Areas added as aggregator in config.json and related geojsons
  - vizSidebar - added check/uncheck all toggle for checkbox filters with more than 5 options
  - vizSidebar - added subaggregator selection for long lists of aggregators
