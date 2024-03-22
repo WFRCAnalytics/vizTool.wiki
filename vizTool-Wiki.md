@@ -17,7 +17,7 @@ Version 9.1 is expected to prepare the data for this tool. Until then, contact B
 The following wrap-up items will be finished in Phase 1 of the vizTool:
 
 **General**
-- Scenario selector enhancements
+- Scenario selector enhancements (debugging)
 - Add segment summary geography: Truck Routes, freight corridors
 - Add segment summary geography: RTP Projects GIS-ID (85-90% of projects).... SEGID, GISID, PROJECTID
 - Add zone summary geography: Small Areas
@@ -25,11 +25,11 @@ The following wrap-up items will be finished in Phase 1 of the vizTool:
 - vizMap: Fix percent change
 
 **Road Segments**
-- Max V/C into Voyager
+- Max V/C into Voyager (done)
 
 **Road Trends**
-- Vehicle-hours of delay
-- Centerline miles
+- Vehicle-hours of delay (done)
+- Centerline miles (done)
 
 **Transit Segments**
 - Number of routes
