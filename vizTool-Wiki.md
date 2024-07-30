@@ -16,6 +16,9 @@ Version 9.1 is expected to prepare the data for this tool. Until then, contact B
 
 The following wrap-up items will be finished in Phase 1 of the vizTool:
 
+**Documentation**
+- User Guide
+
 **Scenario Management**
 - Create geojsons
 - Populate scenarios and scenario trends jsons
