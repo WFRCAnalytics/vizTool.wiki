@@ -1,3 +1,31 @@
+
+# What's New in v24.2.12
+ - vizMap - Added title and text detailing selected filter options as subtitle to chart
+ - Added hover info text above attribute selector
+ - Put legend into collapsible widget
+
+# What's New in v24.2.8
+ - Equity Focus Areas added as aggregator in config.json and related geojsons
+ - vizSidebar - added check/uncheck all toggle for checkbox filters with more than 5 options
+ - vizSidebar - added subaggregator selection for long lists of aggregators
+ - vizTrend - added chart mode option to pick values, percent change, or absolute change
+ - vizTrend - added y-axis title to chart
+ - vizTrend - added text detailing selected filter options as subtitle to chart
+ - vizTrend - replaced district #s with names
+ - Changed zonal city aggregation to CITY_UGRC (will replace in future)
+ - Indented modes to reveal subtotal structure
+
+# What's in v24.1
+ - Roadway Segments (lanes, volumes, speeds, V/Cs)
+ - Volume Trends (VMT, VHT)
+ - Transit Segments (riders)
+ - Boardings Trends (daily riders)
+ - Zone Mode Share Person Trips
+ - Zone Mode Share Person Trip Trends
+ - Socioeconomics
+ - Socioeconomic Trends
+ - Access-to-Opportunities
+
 # Phase 1 Wrap up items...
 
 The following wrap-up items will be finished in Phase 1 of the vizTool:
@@ -46,35 +74,3 @@ The following wrap-up items will be finished in Phase 1 of the vizTool:
 - Transit stop map with boardings and alightings
 - Ridership trends... different from boardings trends this would be trips-based
 
-# Next Steps
-
-Provide feedback... Consider yourself a beta tester.
-
-Remember this is a data explorer... not an authoritative answer.
-
-# What's New in v24.2.12
- - vizMap - Added title and text detailing selected filter options as subtitle to chart
- - Added hover info text above attribute selector
- - Put legend into collapsible widget
-
-# What's New in v24.2.8
- - Equity Focus Areas added as aggregator in config.json and related geojsons
- - vizSidebar - added check/uncheck all toggle for checkbox filters with more than 5 options
- - vizSidebar - added subaggregator selection for long lists of aggregators
- - vizTrend - added chart mode option to pick values, percent change, or absolute change
- - vizTrend - added y-axis title to chart
- - vizTrend - added text detailing selected filter options as subtitle to chart
- - vizTrend - replaced district #s with names
- - Changed zonal city aggregation to CITY_UGRC (will replace in future)
- - Indented modes to reveal subtotal structure
-
-# What's in v24.1
- - Roadway Segments (lanes, volumes, speeds, V/Cs)
- - Volume Trends (VMT, VHT)
- - Transit Segments (riders)
- - Boardings Trends (daily riders)
- - Zone Mode Share Person Trips
- - Zone Mode Share Person Trip Trends
- - Socioeconomics
- - Socioeconomic Trends
- - Access-to-Opportunities
