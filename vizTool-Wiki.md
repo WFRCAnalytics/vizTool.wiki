@@ -24,19 +24,19 @@ The following wrap-up items will be finished in Phase 1 of the vizTool:
 - Populate scenarios and scenario trends jsons
 
 **General**
-- Scenario selector enhancements (DONE)
+- ~~Scenario selector enhancements~~ (DONE)
 - Add segment summary geography: Truck Routes, freight corridors
 - Add segment summary geography: RTP Projects GIS-ID (85-90% of projects).... SEGID, GISID, PROJECTID
 - Add zone summary geography: Small Areas
-- vizMap: Fix popup (DONE)
+- ~~vizMap: Fix popup~~ (DONE)
 - vizMap: Fix percent change
 
 **Road Segments**
-- Max V/C into Voyager (DONE)
+- ~~Max V/C into Voyager~~ (DONE)
 
 **Road Trends**
-- Vehicle-hours of delay (DONE)
-- Centerline miles (DONE)
+- ~~Vehicle-hours of delay~~ (DONE)
+- ~~Centerline miles~~ (DONE)
 
 **Transit Segments**
 - Number of routes
@@ -53,7 +53,7 @@ The following wrap-up items will be finished in Phase 1 of the vizTool:
 - For auto trips, add filter for drive-alone, 2-people, 3+-people
 
 **Access to Opportunity**
-- Add aggregation to multiple geographies (DONE)
+- ~~Add aggregation to multiple geographies~~ (DONE)
 - Add vizTrends view
 
 # Potential Items in Phase 2
