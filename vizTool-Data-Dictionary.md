@@ -29,7 +29,7 @@ Here’s the modified version of your content with Markdown formatting:
 
 ---
 
-# `scenarios.json` Structure and Fields
+# `scenarios.json`
 
 ## Overview
 The `scenarios.json` file is a key configuration file that defines the various models, scenarios, and trends used in your app. It specifies the initial scenario selection, available trends, and the detailed configuration of each scenario, including the associated GeoJSON files and trend codes.
