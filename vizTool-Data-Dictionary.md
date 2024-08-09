@@ -1,3 +1,30 @@
+# Introduction
+This documentation provides a detailed overview of the key configuration files used in your app, including `scenarios.json`, `app.json`, `attributes.json`, and `aggregators.json`. These files define how scenarios, trends, attributes, and geographic aggregators are structured and displayed in the app. Understanding the structure and fields of these JSON files is essential for managing and customizing the app's user interface and data visualization capabilities.
+
+# Contents
+- [scenarios.json Structure and Fields](#scenariosjson-structure-and-fields)
+  - [Overview](#overview)
+  - [Structure](#structure)
+  - [Key Sections and Fields](#key-sections-and-fields)
+  - [Usage](#usage)
+- [app.json Structure and Fields](#appjson-structure-and-fields)
+  - [Overview](#overview-1)
+  - [Structure](#structure-1)
+  - [Key Fields in templateSettings](#key-fields-in-templatesettings)
+  - [Usage](#usage-1)
+- [attributes.json Structure and Fields](#attributesjson-structure-and-fields)
+  - [Overview](#overview-2)
+  - [Structure](#structure-2)
+  - [Key Fields and Sections](#key-fields-and-sections)
+  - [Example Renderers](#example-renderers)
+  - [Usage](#usage-2)
+- [aggregators.json Structure and Fields](#aggregatorsjson-structure-and-fields)
+  - [Overview](#overview-3)
+  - [Structure](#structure-3)
+  - [Key Fields and Sections](#key-fields-and-sections-1)
+  - [Example Aggregators](#example-aggregators)
+  - [Usage](#usage-3)
+
 # `scenarios.json` Structure and Fields
 
 ## Overview
@@ -100,7 +127,9 @@ The `templateSettings` object contains various properties that control the visua
   - **`fName`**: The user-friendly name or label of the filter.
   - **`fWidget`**: The type of UI element used to interact with the filter (e.g., dropdown, checkboxes).
   - **`fSelected`**: The default value(s) selected for this filter when the visualization is loaded.
-  - **`fOptions`**: An array of options that the filter provides for the user to select from.
+  - **`fOptions`**: An array of options that the
+
+ filter provides for the user to select from.
   - **`fOptionsJson`**: If the filter options are dynamically loaded, this specifies the JSON file from which to load the options.
   - **`fOptionValue`**: The value used internally for the filter option.
   - **`fOptionName`**: The display name for the filter option, shown to the user.
@@ -174,3 +203,52 @@ The `attributes.json` file is crucial for defining how different data attributes
 - **Enhance User Understanding**: Provide clear, formatted labels that help users interpret the data more easily, with expressions that ensure consistency in how numbers are displayed.
 
 This structured approach ensures that data is presented in a meaningful and visually intuitive way, enabling users to make informed decisions based on the visualized attributes.
+
+# `aggregators.json` Structure and Fields
+
+## Overview
+The `aggregators.json` file defines the different geographic aggregators used in your app. Aggregators are geographic boundaries or zones such as Traffic Analysis Zones (TAZ), cities, districts, or counties. They help in grouping and summarizing data based on these predefined geographic units, making it easier to analyze patterns and trends across different spatial scales.
+
+## Structure
+The `aggregators.json` is organized by aggregator codes (e.g., `"TAZID"`, `"CITY_NAME"`, `"DISTSML"`). Each aggregator includes configuration details such as its display name, the corresponding GeoJSON key, and the field used to label the geographic units.
+
+## Key Fields and Sections
+
+### Aggregator Code (`"TAZID"`, `"CITY_NAME"`, `"DISTSML"`, etc.)
+Each geographic unit is identified by a unique aggregator code, which serves as the key for its configuration.
+
+- **`agTitleText`**: The title or label of the aggregator, which will be displayed in the app’s UI (e.g., `"TAZ"`, `"City"`, `"Small District"`).
+
+- **`agGeoJsonKey`**: The key used to reference the corresponding GeoJSON file that contains the geographic boundaries for this aggregator. This key must match the one used in the `scenarios.json` to ensure correct mapping.
+
+- **`agCodeLabelField`**: The field within the GeoJSON file that contains the labels for the geographic units (e.g., `"TAZID"` for TAZs, `"CITY_NAME"` for cities). This is the attribute used to display the name of each unit in the app.
+
+- **`agSelected`** (Optional): Specifies the default selected values for the aggregator. It can be an array of one or more selected values (e.g., `"35"` for a specific county, `"WFRC"` for a planning area).
+
+- **`agOptions`** (Optional): An array of options for aggregators that allow user selection between different values (e.g., `"MAG"` or `"WFRC"` for planning areas, `"EFA"` or `"Non-EFA"` for Equity Focus Areas). Each option includes:
+  - **`value`**: The internal value used to identify the option.
+  - **`label`**: The display label for the option, shown in the UI.
+
+## Example Aggregators
+
+### **`TAZID`** (Traffic Analysis Zone)
+- **`agTitleText`**: `"TAZ"` - Displays "TAZ" as the label in the UI.
+- **`agGeoJsonKey`**: `"taz"` - Links to the `"taz"` GeoJSON file.
+- **`agCodeLabelField`**: `"TAZID"` - Uses the `"TAZID"` field from the GeoJSON to label the TAZs.
+
+### **`PLANAREA`** (Planning Area)
+- **`agTitleText`**: `"Plan Area"` - Displays "Plan Area" as the label in the UI.
+- **`agSelected`**: `["WFRC"]` - Preselects the `"WFRC"` planning area.
+- **`agCodeLabelField`**: `"PLANAREA"` - Uses the `"PLANAREA"` field from the data to label the planning areas.
+- **`agOptions`**: An array that allows users to choose between `"MAG"` and `"WFRC"` planning areas.
+
+## Usage
+The `aggregators.json` file is essential for
+
+ defining how geographic data is grouped and summarized in your app. It allows you to:
+
+- **Define Geographic Units**: Specify different types of geographic boundaries or zones (e.g., TAZ, city, district) for data aggregation and analysis.
+- **Link to GeoJSON Data**: Ensure that the correct geographic data is used for mapping and analysis by linking aggregators to their corresponding GeoJSON files.
+- **Customize User Selections**: Preselect specific geographic units or allow users to choose between different options, enabling flexible data exploration based on user needs.
+
+This structured approach ensures that your app can effectively handle and present data at various geographic scales, providing users with powerful tools for spatial analysis.
