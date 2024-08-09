@@ -2,12 +2,12 @@
 
 # scenario-trends.json
 
-## `app.json` Structure and Fields
+# `app.json` Structure and Fields
 
-### Overview
+## Overview
 The `app.json` file serves as the configuration blueprint for your app’s user interface, specifically defining how different datasets are visualized through menus, submenus, and templates. It allows you to customize what data is presented, how it is displayed, and how users can interact with it.
 
-### Structure
+## Structure
 The `app.json` is organized hierarchically:
 
 - **`menuItems`**: This is the top-level array that contains the main menu categories.
@@ -22,7 +22,7 @@ The `app.json` is organized hierarchically:
       - **`vizComingSoon`**: Placeholder for future visualizations.
     - **`templateSettings`**: A detailed configuration object that specifies how the data is displayed within the chosen template.
 
-### Key Fields in `templateSettings`
+## Key Fields in `templateSettings`
 The `templateSettings` object contains various properties that control the visualization’s behavior and appearance:
 
 - **`jsonFileName`**: The name of the JSON file that contains the data for the visualization. This file is typically pre-processed and structured to meet the app’s requirements.
@@ -56,7 +56,7 @@ The `templateSettings` object contains various properties that control the visua
   - **`fOptionName`**: The display name for the filter option, shown to the user.
   - **`fUserModifiable`**: A boolean indicating whether the user can modify the filter selection or if it’s fixed.
 
-### Usage
+## Usage
 This structured configuration is crucial for managing complex datasets and their visual representation in your app. Each `menuItem` defines a broad category of data, like transportation or socioeconomics, while the submenus allow users to drill down into specific visualizations, such as road segments, transit trends, or socio-economic metrics.
 
 - **Menus and Submenus**: Organize the user interface and provide easy navigation through different datasets.
