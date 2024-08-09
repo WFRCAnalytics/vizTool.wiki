@@ -93,7 +93,7 @@ The `templateSettings` object contains various properties that control the visua
   
 - **`attributeSelected`**: The attribute that is selected by default when the visualization is first loaded.
   
-- **`attributes`**: An array of attribute codes that are available for the user to select and view. Each code corresponds to a specific data point in the visualization.
+- **`attributes`**: An array of attribute codes that are available for the user to select and view. Each code corresponds to a specific data point in the visualization. See details in `attributes.json`.
   
 - **`filters`**: This array defines the filtering options available to users, allowing them to refine the data displayed based on specific criteria.
   - **`fCode`**: A unique code identifying the filter.
@@ -112,3 +112,65 @@ This structured configuration is crucial for managing complex datasets and their
 - **Menus and Submenus**: Organize the user interface and provide easy navigation through different datasets.
 - **Templates**: Define how the data is visualized, whether as maps, trends, or other formats.
 - **Attributes and Filters**: Give users control over what data they see and how it’s presented, enabling a customized and meaningful exploration of the data.
+
+# `attributes.json` Structure and Fields
+
+## Overview
+The `attributes.json` file defines how specific attributes of features (such as lanes, speed, or worker counts) are visualized within your app. It contains configuration settings for rendering these attributes on a map, including symbolization rules, label expressions, and how changes in the attributes are displayed.
+
+## Structure
+The `attributes.json` is organized by attribute codes, where each code corresponds to a specific feature attribute. For each attribute, there is a configuration that defines how it is displayed under different conditions.
+
+## Key Fields and Sections
+
+### 1. Attribute Code (`"aLanes"`, `"aFt"`, `"aCap1HL"`, etc.)
+Each attribute is identified by a unique code, such as `"aLanes"` for the number of lanes, `"aFt"` for functional type, or `"aCap1HL"` for capacity per hour per lane.
+
+- **`aDisplayName`**: This is the user-friendly name of the attribute that will be displayed in the app (e.g., `"Lanes"`, `"Functional Type"`).
+  
+- **`rendererCollection`**: This is the core section where different rendering options for the attribute are defined. It includes different rendering contexts such as `"main"`, `"compare_abs"`, and `"compare_pct"`.
+
+### 2. `rendererCollection`
+The `rendererCollection` defines how the attribute is rendered under different contexts. The key contexts include:
+
+- **`main`**: The primary renderer for the attribute, used to display the attribute’s value in a typical view.
+- **`compare_abs`**: A renderer used to display absolute changes in the attribute’s value, comparing different scenarios or time periods.
+- **`compare_pct`**: A renderer used to display percentage changes in the attribute’s value.
+
+Each renderer includes the following key fields:
+
+- **`name`**: The name of the renderer, describing the context or purpose of the visualization (e.g., `"Number of Lanes"`, `"Change in Lanes"`).
+  
+- **`field`**: Specifies the field in the data from which the attribute values are derived (usually `"dVal"`).
+  
+- **`labelExpressionInfo`**: An expression used to format how the attribute value is displayed as a label. This often involves conditional formatting or converting values to a specific format (e.g., adding commas for thousands separators).
+  
+- **`classBreakInfos`**: An array of class breaks that define how different ranges of attribute values are visualized.
+  - **`minValue`** and **`maxValue`**: Define the range of values for the class.
+  - **`symbol`**: Specifies the symbolization for features that fall within the class, such as color, line width, and type (e.g., `"simple-line"` for line features, `"simple-fill"` for polygon features).
+  - **`label`**: The label that describes the class break (e.g., `"3 Lanes or Less"`, `"4 to 5 Lanes"`).
+
+- **`defaultSymbol`**: Defines the default symbol for features that do not fall into any of the defined class breaks.
+  
+- **`defaultLabel`**: The label used for features that fall outside of the defined class breaks.
+
+## Example Renderers
+
+### **`aLanes`** (Lanes)
+- **`main`**: Displays the number of lanes with different line widths and colors depending on the number of lanes (e.g., gray for 3 lanes or less, red for 12-13 lanes).
+- **`compare_abs`**: Displays the change in the number of lanes, with colors ranging from red for decreases to green for increases.
+- **`compare_pct`**: Displays the percentage change in the number of lanes, with a gradient from red (negative change) to green (positive change).
+
+### **`aFfSpd`** (Free-flow Speed)
+- **`main`**: Visualizes the free-flow speed with color coding from blue (slowest) to red (fastest).
+- **`compare_abs`**: Shows the absolute change in free-flow speed, with blue indicating an increase and red a decrease.
+- **`compare_pct`**: Displays percentage changes in speed, using a similar color scheme to indicate the magnitude of change.
+
+## Usage
+The `attributes.json` file is crucial for defining how different data attributes are visualized within your app. It allows you to:
+
+- **Customize Visualization**: Define specific visualization rules based on the attribute’s value, including different colors, line widths, and labels for different ranges of values.
+- **Compare Scenarios**: Use the `compare_abs` and `compare_pct` renderers to visualize changes between scenarios or over time, helping users quickly identify significant differences.
+- **Enhance User Understanding**: Provide clear, formatted labels that help users interpret the data more easily, with expressions that ensure consistency in how numbers are displayed.
+
+This structured approach ensures that data is presented in a meaningful and visually intuitive way, enabling users to make informed decisions based on the visualized attributes.
