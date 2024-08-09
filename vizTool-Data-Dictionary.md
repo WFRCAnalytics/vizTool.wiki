@@ -2,30 +2,30 @@
 This documentation provides a detailed overview of the key configuration files used in your app, including `scenarios.json`, `app.json`, `attributes.json`, and `aggregators.json`. These files define how scenarios, trends, attributes, and geographic aggregators are structured and displayed in the app. Understanding the structure and fields of these JSON files is essential for managing and customizing the app's user interface and data visualization capabilities.
 
 # Contents
-- [scenarios.json Structure and Fields](#scenariosjson-structure-and-fields)
+- [scenarios.json](#scenariosjson)
   - [Overview](#overview)
   - [Structure](#structure)
   - [Key Sections and Fields](#key-sections-and-fields)
   - [Usage](#usage)
-- [app.json Structure and Fields](#appjson-structure-and-fields)
+- [app.json](#appjson)
   - [Overview](#overview-1)
   - [Structure](#structure-1)
   - [Key Fields in templateSettings](#key-fields-in-templatesettings)
   - [Usage](#usage-1)
-- [attributes.json Structure and Fields](#attributesjson-structure-and-fields)
+- [attributes.json](#attributesjson)
   - [Overview](#overview-2)
   - [Structure](#structure-2)
   - [Key Fields and Sections](#key-fields-and-sections)
   - [Example Renderers](#example-renderers)
   - [Usage](#usage-2)
-- [aggregators.json Structure and Fields](#aggregatorsjson-structure-and-fields)
+- [aggregators.json](#aggregatorsjson)
   - [Overview](#overview-3)
   - [Structure](#structure-3)
   - [Key Fields and Sections](#key-fields-and-sections-1)
   - [Example Aggregators](#example-aggregators)
   - [Usage](#usage-3)
 
-# `scenarios.json` Structure and Fields
+# `scenarios.json`
 
 ## Overview
 The `scenarios.json` file is a key configuration file that defines the various scenarios and trends used in your app. It specifies the initial scenario selection, available trends, and the detailed configuration of each scenario, including the associated GeoJSON files and trend codes.
@@ -79,7 +79,7 @@ This configuration file is essential for managing and displaying different scena
 
 By organizing scenarios and trends in this manner, the `scenarios.json` file ensures that the app is flexible, easy to navigate, and capable of handling complex datasets for analysis and decision-making.
 
-# `app.json` Structure and Fields
+# `app.json`
 
 ## Overview
 The `app.json` file serves as the configuration blueprint for your app’s user interface, specifically defining how different datasets are visualized through menus, submenus, and templates. It allows you to customize what data is presented, how it is displayed, and how users can interact with it.
@@ -142,7 +142,7 @@ This structured configuration is crucial for managing complex datasets and their
 - **Templates**: Define how the data is visualized, whether as maps, trends, or other formats.
 - **Attributes and Filters**: Give users control over what data they see and how it’s presented, enabling a customized and meaningful exploration of the data.
 
-# `attributes.json` Structure and Fields
+# `attributes.json`
 
 ## Overview
 The `attributes.json` file defines how specific attributes of features (such as lanes, speed, or worker counts) are visualized within your app. It contains configuration settings for rendering these attributes on a map, including symbolization rules, label expressions, and how changes in the attributes are displayed.
@@ -204,7 +204,7 @@ The `attributes.json` file is crucial for defining how different data attributes
 
 This structured approach ensures that data is presented in a meaningful and visually intuitive way, enabling users to make informed decisions based on the visualized attributes.
 
-# `aggregators.json` Structure and Fields
+# `aggregators.json`
 
 ## Overview
 The `aggregators.json` file defines the different geographic aggregators used in your app. Aggregators are geographic boundaries or zones such as Traffic Analysis Zones (TAZ), cities, districts, or counties. They help in grouping and summarizing data based on these predefined geographic units, making it easier to analyze patterns and trends across different spatial scales.
