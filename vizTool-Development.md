@@ -34,8 +34,8 @@ The following wrap-up items will be finished in Phase 1 of the vizTool:
 - User Guide
 
 **Scenario Management**
-- Create geojsons
-- Populate scenarios and scenario trends jsons
+- ~~Create geojsons~~ (DONE)
+- ~~Populate scenarios and scenario trends jsons~~ (DONE)
 
 **General**
 - ~~Scenario selector enhancements~~ (DONE)
@@ -43,7 +43,7 @@ The following wrap-up items will be finished in Phase 1 of the vizTool:
 - Add segment summary geography: RTP Projects GIS-ID (85-90% of projects).... SEGID, GISID, PROJECTID
 - Add zone summary geography: Small Areas
 - ~~vizMap: Fix popup~~ (DONE)
-- vizMap: Fix percent change
+- ~~vizMap: Fix percent change~~ (DONE)
 
 **Road Segments**
 - ~~Max V/C into Voyager~~ (DONE)
@@ -54,13 +54,13 @@ The following wrap-up items will be finished in Phase 1 of the vizTool:
 
 **Transit Segments**
 - Number of routes
-- Buses per hour
-- Travel speed
-- Transit route name/filter enhancements
+- ~~Buses per hour~~ (DONE)
+- ~~Travel speed~~ (DONE)
+- ~~Transit route name/filter enhancements~~ (DONE)
 
 **Transit Trends**
 - Travel time
-- Transit route name/filter enhancements
+- ~~Transit route name/filter enhancements~~ (DONE)
 
 **Zone Mode Person Trips**
 - Add divide by functionality to get shares
@@ -71,6 +71,6 @@ The following wrap-up items will be finished in Phase 1 of the vizTool:
 - Add vizTrends view
 
 # Phase 2 Potential Items
-- Transit stop map with boardings and alightings
-- Ridership trends... different from boardings trends this would be trips-based
+- ~~Transit stop map with boardings and alightings~~ (DONE)
+- Ridership trends... different from boardings trends this would be trips-based (shares report)
 
