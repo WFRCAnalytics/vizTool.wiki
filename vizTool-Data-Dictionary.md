@@ -2,77 +2,28 @@
 This documentation provides a detailed overview of the key configuration files used in your app, including `scenarios.json`, `app.json`, `attributes.json`, and `aggregators.json`. These files define how scenarios, trends, attributes, and geographic aggregators are structured and displayed in the app. Understanding the structure and fields of these JSON files is essential for managing and customizing the app's user interface and data visualization capabilities.
 
 # Contents
-- [scenarios.json](#scenariosjson)
-- [app.json](#appjson)
-- [attributes.json](#attributesjson)
-- [aggregators.json](#aggregatorsjson)
-
----
-
-# `scenarios.json`
-
-- [Overview](#overview)
-- [Structure](#structure)
-- [Key Sections and Fields](#key-sections-and-fields)
-- [Usage](#usage)
-
-## Overview
-The `scenarios.json` file is a key configuration file that defines the various models, scenarios, and trends used in your app. It specifies the initial scenario selection, available trends, and the detailed configuration of each scenario, including the associated GeoJSON files and trend codes.
-
-## Structure
-The `scenarios.json` is organized into four main sections:
-
-- **`initial_select`**: Defines the default scenario selected when the app is first loaded.
-- **`models`**: Contains the different models available, each associated with specific GeoJSON files used for mapping and visualization.
-- **`trends`**: Lists the trends available for analysis within the app, including whether they should be displayed by default.
-- **`scenarios`**: Contains detailed information about each scenario, including the associated trends and scenario-specific settings.
-
-## Key Sections and Fields
-
-### 1. `initial_select`
-This section specifies the scenario that is initially selected when the app starts.
-
-- **`modVersion`**: The version identifier of the model or scenario, typically a unique string.
-- **`scnGroup`**: The group or category to which this scenario belongs (e.g., `Build_Phase1`).
-- **`scnYear`**: The year associated with this scenario, indicating the timeframe for the data (e.g., `2050`).
-
-### 2. `models`
-This section defines the different models available, each associated with specific GeoJSON files.
-
-- **`modVersion`**: The version identifier of the model (e.g., `"v910_20240807"`).
-- **`geojsons`**: A collection of GeoJSON files linked to this model, used for mapping and visualizations.
-  - **`segment`**: GeoJSON file for road segments or other linear features.
-  - **`taz`**: GeoJSON file for Traffic Analysis Zones (TAZ).
-  - **`city`**: GeoJSON file for city boundaries or related areas.
-  - **`distSml`**: GeoJSON file for small district boundaries.
-  - **`distMed`**: GeoJSON file for medium district boundaries.
-  - **`distLrg`**: GeoJSON file for large district boundaries.
-  - **`distSup`**: GeoJSON file for super district boundaries.
-
-### 3. `trends`
-This section defines the trends available for analysis. Each trend can be toggled on or off by default.
-
-- **`scnTrendCode`**: A unique code identifying the trend (e.g., `BRT` for Bus Rapid Transit).
-- **`displayName`**: The name of the trend as it will be displayed in the app’s UI.
-- **`displayByDefault`**: A boolean value (`true` or `false`) indicating whether this trend should be displayed by default when the app loads.
-
-### 4. `scenarios`
-This section provides detailed configurations for each scenario. Each scenario includes:
-
-- **`modVersion`**: The version identifier of the model or scenario, matching the one used in `initial_select`.
-- **`scnGroup`**: The group or category this scenario belongs to (e.g., `Build_Phase1`, `NoBuild_Phase1`).
-- **`scnYear`**: The year associated with this scenario.
-- **`scnTrendCodes`**: An array of trend codes that are relevant to this scenario. These codes link back to the trends defined in the `trends` section.
-
-## Usage
-This configuration file is essential for managing and displaying different scenarios and trends within your app. It allows you to:
-
-- **Preselect Scenarios**: Define which scenario is loaded by default when the user first interacts with the app.
-- **Control Trend Display**: Specify which trends are available and whether they should be displayed by default.
-- **Link GeoJSON Files**: Associate each scenario with the correct GeoJSON files for accurate mapping and visualization.
-- **Manage Scenarios**: Group scenarios by category (e.g., `Build`, `NoBuild`), making it easier to compare different planning or analysis outcomes.
-
-By organizing scenarios and trends in this manner, the `scenarios.json` file ensures that the app is flexible, easy to navigate, and capable of handling complex datasets for analysis and decision-making.
+- **[app.json](#appjson)**
+  - [Overview](#overview-1)
+  - [Structure](#structure-1)
+  - [Key Fields in templateSettings](#key-fields-in-templatesettings)
+  - [Usage](#usage-1)
+- **[attributes.json](#attributesjson)**
+  - [Overview](#overview-2)
+  - [Structure](#structure-2)
+  - [Key Fields and Sections](#key-fields-and-sections)
+  - [Example Renderers](#example-renderers)
+  - [Usage](#usage-2)
+- **[aggregators.json](#aggregatorsjson)**
+  - [Overview](#overview-3)
+  - [Structure](#structure-3)
+  - [Key Fields and Sections](#key-fields-and-sections-1)
+  - [Example Aggregators](#example-aggregators)
+  - [Usage](#usage-3)
+- **[scenarios.json](#scenariosjson)**
+  - [Overview](#overview)
+  - [Structure](#structure)
+  - [Key Sections and Fields](#key-sections-and-fields)
+  - [Usage](#usage)
 
 ---
 
@@ -80,16 +31,44 @@ This version keeps your original structure and explanations while incorporating 
 
 # `app.json`
 
-  - [Overview](#overview-1)
-  - [Structure](#structure-1)
-  - [Key Fields in templateSettings](#key-fields-in-templatesettings)
-  - [Usage](#usage-1)
-
 ## Overview
 The `app.json` file serves as the configuration blueprint for your app’s user interface, specifically defining how different datasets are visualized through menus, submenus, and templates. It allows you to customize what data is presented, how it is displayed, and how users can interact with it.
 
 ## Structure
 The `app.json` is organized hierarchically:
+
+- **splash**
+  Configuration for the splash screen that appears when the app is loaded.
+  - **title**: String  
+    Title displayed in the splash screen.
+  - **textHtml**: HTML String  
+    Detailed HTML content, including notices, links, and instructions.
+  - **on**: Boolean  
+    Controls whether the splash screen is displayed (`true` or `false`).
+
+- **checkboxesSelector**
+  Configuration for the checkboxes used in the app.
+  - **numOptionsForCheckAllButton**: Integer  
+    Number of options required to enable the "Check All" button.
+  - **textCheckAll**: String  
+    Text displayed for the "Check All" button.
+  - **textUncheckAll**: String  
+    Text displayed for the "Uncheck All" button.
+
+- **onOpen**
+  Configuration for the app’s state when it is first opened.
+  - **menuItem**: String  
+    The default menu item selected upon opening.
+  - **modelEntity**: String  
+    The default model entity displayed upon opening.
+  - **centerMap**: Object  
+    The initial center point of the map.
+    - **lat**: Float  
+      Latitude of the center point.
+    - **lon**: Float  
+      Longitude of the center point.
+  - **zoomMap**: Integer  
+    The zoom level of the map when the app is opened.
 
 - **`menuItems`**: This is the top-level array that contains the main menu categories.
   - **`menuText`**: The text that will be displayed for this main menu item in the UI.
@@ -147,12 +126,6 @@ This structured configuration is crucial for managing complex datasets and their
 - **Attributes and Filters**: Give users control over what data they see and how it’s presented, enabling a customized and meaningful exploration of the data.
 
 # `attributes.json`
-
-- [Overview](#overview-2)
-- [Structure](#structure-2)
-- [Key Fields and Sections](#key-fields-and-sections)
-- [Example Renderers](#example-renderers)
-- [Usage](#usage-2)
 
 ## Overview
 The `attributes.json` file defines how specific attributes of features (such as lanes, speed, or worker counts) are visualized within your app. It contains configuration settings for rendering these attributes on a map, including symbolization rules, label expressions, and how changes in the attributes are displayed.
@@ -216,12 +189,6 @@ This structured approach ensures that data is presented in a meaningful and visu
 
 # `aggregators.json`
 
-- [Overview](#overview-3)
-- [Structure](#structure-3)
-- [Key Fields and Sections](#key-fields-and-sections-1)
-- [Example Aggregators](#example-aggregators)
-- [Usage](#usage-3)
-
 ## Overview
 The `aggregators.json` file defines the different geographic aggregators used in your app. Aggregators are geographic boundaries or zones such as Traffic Analysis Zones (TAZ), cities, districts, or counties. They help in grouping and summarizing data based on these predefined geographic units, making it easier to analyze patterns and trends across different spatial scales.
 
@@ -268,3 +235,65 @@ The `aggregators.json` file is essential for
 - **Customize User Selections**: Preselect specific geographic units or allow users to choose between different options, enabling flexible data exploration based on user needs.
 
 This structured approach ensures that your app can effectively handle and present data at various geographic scales, providing users with powerful tools for spatial analysis.
+
+---
+
+# `scenarios.json`
+
+## Overview
+The `scenarios.json` file is a key configuration file that defines the various models, scenarios, and trends used in your app. It specifies the initial scenario selection, available trends, and the detailed configuration of each scenario, including the associated GeoJSON files and trend codes.
+
+## Structure
+The `scenarios.json` is organized into four main sections:
+
+- **`initial_select`**: Defines the default scenario selected when the app is first loaded.
+- **`models`**: Contains the different models available, each associated with specific GeoJSON files used for mapping and visualization.
+- **`trends`**: Lists the trends available for analysis within the app, including whether they should be displayed by default.
+- **`scenarios`**: Contains detailed information about each scenario, including the associated trends and scenario-specific settings.
+
+## Key Sections and Fields
+
+### 1. `initial_select`
+This section specifies the scenario that is initially selected when the app starts.
+
+- **`modVersion`**: The version identifier of the model or scenario, typically a unique string.
+- **`scnGroup`**: The group or category to which this scenario belongs (e.g., `Build_Phase1`).
+- **`scnYear`**: The year associated with this scenario, indicating the timeframe for the data (e.g., `2050`).
+
+### 2. `models`
+This section defines the different models available, each associated with specific GeoJSON files.
+
+- **`modVersion`**: The version identifier of the model (e.g., `"v910_20240807"`).
+- **`geojsons`**: A collection of GeoJSON files linked to this model, used for mapping and visualizations.
+  - **`segment`**: GeoJSON file for road segments or other linear features.
+  - **`taz`**: GeoJSON file for Traffic Analysis Zones (TAZ).
+  - **`city`**: GeoJSON file for city boundaries or related areas.
+  - **`distSml`**: GeoJSON file for small district boundaries.
+  - **`distMed`**: GeoJSON file for medium district boundaries.
+  - **`distLrg`**: GeoJSON file for large district boundaries.
+  - **`distSup`**: GeoJSON file for super district boundaries.
+
+### 3. `trends`
+This section defines the trends available for analysis. Each trend can be toggled on or off by default.
+
+- **`scnTrendCode`**: A unique code identifying the trend (e.g., `BRT` for Bus Rapid Transit).
+- **`displayName`**: The name of the trend as it will be displayed in the app’s UI.
+- **`displayByDefault`**: A boolean value (`true` or `false`) indicating whether this trend should be displayed by default when the app loads.
+
+### 4. `scenarios`
+This section provides detailed configurations for each scenario. Each scenario includes:
+
+- **`modVersion`**: The version identifier of the model or scenario, matching the one used in `initial_select`.
+- **`scnGroup`**: The group or category this scenario belongs to (e.g., `Build_Phase1`, `NoBuild_Phase1`).
+- **`scnYear`**: The year associated with this scenario.
+- **`scnTrendCodes`**: An array of trend codes that are relevant to this scenario. These codes link back to the trends defined in the `trends` section.
+
+## Usage
+This configuration file is essential for managing and displaying different scenarios and trends within your app. It allows you to:
+
+- **Preselect Scenarios**: Define which scenario is loaded by default when the user first interacts with the app.
+- **Control Trend Display**: Specify which trends are available and whether they should be displayed by default.
+- **Link GeoJSON Files**: Associate each scenario with the correct GeoJSON files for accurate mapping and visualization.
+- **Manage Scenarios**: Group scenarios by category (e.g., `Build`, `NoBuild`), making it easier to compare different planning or analysis outcomes.
+
+By organizing scenarios and trends in this manner, the `scenarios.json` file ensures that the app is flexible, easy to navigate, and capable of handling complex datasets for analysis and decision-making.
