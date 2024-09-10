@@ -3,33 +3,20 @@ This documentation provides a detailed overview of the key configuration files u
 
 # Contents
 - [scenarios.json](#scenariosjson)
-  - [Overview](#overview)
-  - [Structure](#structure)
-  - [Key Sections and Fields](#key-sections-and-fields)
-  - [Usage](#usage)
 - [app.json](#appjson)
-  - [Overview](#overview-1)
-  - [Structure](#structure-1)
-  - [Key Fields in templateSettings](#key-fields-in-templatesettings)
-  - [Usage](#usage-1)
 - [attributes.json](#attributesjson)
-  - [Overview](#overview-2)
-  - [Structure](#structure-2)
-  - [Key Fields and Sections](#key-fields-and-sections)
-  - [Example Renderers](#example-renderers)
-  - [Usage](#usage-2)
 - [aggregators.json](#aggregatorsjson)
-  - [Overview](#overview-3)
-  - [Structure](#structure-3)
-  - [Key Fields and Sections](#key-fields-and-sections-1)
-  - [Example Aggregators](#example-aggregators)
-  - [Usage](#usage-3)
 
 Here’s the modified version of your content with Markdown formatting:
 
 ---
 
 # `scenarios.json`
+
+- [Overview](#overview)
+- [Structure](#structure)
+- [Key Sections and Fields](#key-sections-and-fields)
+- [Usage](#usage)
 
 ## Overview
 The `scenarios.json` file is a key configuration file that defines the various models, scenarios, and trends used in your app. It specifies the initial scenario selection, available trends, and the detailed configuration of each scenario, including the associated GeoJSON files and trend codes.
@@ -95,6 +82,11 @@ This version keeps your original structure and explanations while incorporating 
 
 # `app.json`
 
+  - [Overview](#overview-1)
+  - [Structure](#structure-1)
+  - [Key Fields in templateSettings](#key-fields-in-templatesettings)
+  - [Usage](#usage-1)
+
 ## Overview
 The `app.json` file serves as the configuration blueprint for your app’s user interface, specifically defining how different datasets are visualized through menus, submenus, and templates. It allows you to customize what data is presented, how it is displayed, and how users can interact with it.
 
@@ -158,6 +150,12 @@ This structured configuration is crucial for managing complex datasets and their
 
 # `attributes.json`
 
+- [Overview](#overview-2)
+- [Structure](#structure-2)
+- [Key Fields and Sections](#key-fields-and-sections)
+- [Example Renderers](#example-renderers)
+- [Usage](#usage-2)
+
 ## Overview
 The `attributes.json` file defines how specific attributes of features (such as lanes, speed, or worker counts) are visualized within your app. It contains configuration settings for rendering these attributes on a map, including symbolization rules, label expressions, and how changes in the attributes are displayed.
 
@@ -219,6 +217,12 @@ The `attributes.json` file is crucial for defining how different data attributes
 This structured approach ensures that data is presented in a meaningful and visually intuitive way, enabling users to make informed decisions based on the visualized attributes.
 
 # `aggregators.json`
+
+- [Overview](#overview-3)
+- [Structure](#structure-3)
+- [Key Fields and Sections](#key-fields-and-sections-1)
+- [Example Aggregators](#example-aggregators)
+- [Usage](#usage-3)
 
 ## Overview
 The `aggregators.json` file defines the different geographic aggregators used in your app. Aggregators are geographic boundaries or zones such as Traffic Analysis Zones (TAZ), cities, districts, or counties. They help in grouping and summarizing data based on these predefined geographic units, making it easier to analyze patterns and trends across different spatial scales.
