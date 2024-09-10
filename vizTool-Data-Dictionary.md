@@ -7,8 +7,6 @@ This documentation provides a detailed overview of the key configuration files u
 - [attributes.json](#attributesjson)
 - [aggregators.json](#aggregatorsjson)
 
-Here’s the modified version of your content with Markdown formatting:
-
 ---
 
 # `scenarios.json`
