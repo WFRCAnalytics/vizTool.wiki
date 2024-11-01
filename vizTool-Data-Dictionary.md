@@ -37,38 +37,29 @@ The `app.json` file serves as the configuration blueprint for your app’s user 
 ## Structure
 The `app.json` is organized hierarchically:
 
-- **splash**
+- **`title`**: The primary title of the app (e.g., "vizTool for wf-tdm v9.1").
+- **`subtitle`**: Secondary title or version information (e.g., "v24.10.29 beta").
+
+- **`splash`**
   Configuration for the splash screen that appears when the app is loaded.
-  - **title**: String  
-    Title displayed in the splash screen.
-  - **textHtml**: HTML String  
-    Detailed HTML content, including notices, links, and instructions.
-  - **on**: Boolean  
-    Controls whether the splash screen is displayed (`true` or `false`).
+  - **`title`**: Title displayed in the splash screen.
+  - **`textHtml`**: Detailed HTML content, including notices, links, and instructions.
+  - **`on`**: Controls whether the splash screen is displayed (`true` or `false`).
 
-- **checkboxesSelector**
+- **`checkboxesSelector`**
   Configuration for the checkboxes used in the app.
-  - **numOptionsForCheckAllButton**: Integer  
-    Number of options required to enable the "Check All" button.
-  - **textCheckAll**: String  
-    Text displayed for the "Check All" button.
-  - **textUncheckAll**: String  
-    Text displayed for the "Uncheck All" button.
+  - **`numOptionsForCheckAllButton`**: Threshold of number of options to enable the "Check All" button.
+  - **`textCheckAll`**: Text displayed for the "Check All" button.
+  - **`textUncheckAll`**: Text displayed for the "Uncheck All" button.
 
-- **onOpen**
+- **`onOpen`**
   Configuration for the app’s state when it is first opened.
-  - **menuItem**: String  
-    The default menu item selected upon opening.
-  - **modelEntity**: String  
-    The default model entity displayed upon opening.
-  - **centerMap**: Object  
-    The initial center point of the map.
-    - **lat**: Float  
-      Latitude of the center point.
-    - **lon**: Float  
-      Longitude of the center point.
-  - **zoomMap**: Integer  
-    The zoom level of the map when the app is opened.
+  - **`menuItem`**: The default menu item selected upon opening.
+  - **`modelEntity`**: The default model entity displayed upon opening.
+  - **`centerMap`**: The initial center point of the map.
+    - **`lat`**: Latitude of the center point.
+    - **`lon`**: Longitude of the center point.
+  - **`zoomMap`**: The zoom level of the map when the app is opened.
 
 - **`menuItems`**: This is the top-level array that contains the main menu categories.
   - **`menuText`**: The text that will be displayed for this main menu item in the UI.
