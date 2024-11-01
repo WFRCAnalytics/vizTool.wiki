@@ -5,18 +5,18 @@ This documentation provides a detailed overview of the key configuration files u
 - **[app.json](#appjson)**
   - [Overview](#overview-1)
   - [Structure](#structure-1)
-  - [Key Fields in templateSettings](#key-fields-in-templatesettings)
+  - [Fields in templateSettings](#key-fields-in-templatesettings)
   - [Usage](#usage-1)
 - **[attributes.json](#attributesjson)**
   - [Overview](#overview-2)
   - [Structure](#structure-2)
-  - [Key Fields and Sections](#key-fields-and-sections)
+  - [Fields and Sections](#key-fields-and-sections)
   - [Example Renderers](#example-renderers)
   - [Usage](#usage-2)
 - **[aggregators.json](#aggregatorsjson)**
   - [Overview](#overview-3)
   - [Structure](#structure-3)
-  - [Key Fields and Sections](#key-fields-and-sections-1)
+  - [Fields and Sections](#key-fields-and-sections-1)
   - [Example Aggregators](#example-aggregators)
   - [Usage](#usage-3)
 - **[scenarios.json](#scenariosjson)**
@@ -73,7 +73,7 @@ The `app.json` is organized hierarchically:
       - **`vizComingSoon`**: Placeholder for future visualizations.
     - **`templateSettings`**: A detailed configuration object that specifies how the data is displayed within the chosen template.
 
-## Key Fields in `templateSettings`
+## Fields in `templateSettings`
 The `templateSettings` object contains various properties that control the visualization’s behavior and appearance:
 
 - **`jsonFileName`**: The name of the JSON file that contains the data for the visualization. This file is typically pre-processed and structured to meet the app’s requirements.
@@ -97,17 +97,6 @@ The `templateSettings` object contains various properties that control the visua
 - **`attributes`**: An array of attribute codes that are available for the user to select and view. Each code corresponds to a specific data point in the visualization. See details in `attributes.json`.
   
 - **`filters`**: This array defines the filtering options available to users, allowing them to refine the data displayed based on specific criteria.
-  - **`fCode`**: A unique code identifying the filter.
-  - **`fName`**: The user-friendly name or label of the filter.
-  - **`fWidget`**: The type of UI element used to interact with the filter (e.g., dropdown, checkboxes).
-  - **`fSelected`**: The default value(s) selected for this filter when the visualization is loaded.
-  - **`fOptions`**: An array of options that the
-
- filter provides for the user to select from.
-  - **`fOptionsJson`**: If the filter options are dynamically loaded, this specifies the JSON file from which to load the options.
-  - **`fOptionValue`**: The value used internally for the filter option.
-  - **`fOptionName`**: The display name for the filter option, shown to the user.
-  - **`fUserModifiable`**: A boolean indicating whether the user can modify the filter selection or if it’s fixed.
 
 ## Usage
 This structured configuration is crucial for managing complex datasets and their visual representation in your app. Each `menuItem` defines a broad category of data, like transportation or socioeconomics, while the submenus allow users to drill down into specific visualizations, such as road segments, transit trends, or socio-economic metrics.
@@ -124,7 +113,7 @@ The `attributes.json` file defines how specific attributes of features (such as 
 ## Structure
 The `attributes.json` is organized by attribute codes, where each code corresponds to a specific feature attribute. For each attribute, there is a configuration that defines how it is displayed under different conditions.
 
-## Key Fields and Sections
+## Fields and Sections
 
 ### 1. Attribute Code (`"aLanes"`, `"aFt"`, `"aCap1HL"`, etc.)
 Each attribute is identified by a unique code, such as `"aLanes"` for the number of lanes, `"aFt"` for functional type, or `"aCap1HL"` for capacity per hour per lane.
@@ -186,7 +175,7 @@ The `aggregators.json` file defines the different geographic aggregators used in
 ## Structure
 The `aggregators.json` is organized by aggregator codes (e.g., `"TAZID"`, `"CITY_NAME"`, `"DISTSML"`). Each aggregator includes configuration details such as its display name, the corresponding GeoJSON key, and the field used to label the geographic units.
 
-## Key Fields and Sections
+## Fields and Sections
 
 ### Aggregator Code (`"TAZID"`, `"CITY_NAME"`, `"DISTSML"`, etc.)
 Each geographic unit is identified by a unique aggregator code, which serves as the key for its configuration.
@@ -229,6 +218,44 @@ This structured approach ensures that your app can effectively handle and presen
 
 ---
 
+# `dividers.json`
+
+## Overview
+
+This file defines various geographic and socioeconomic dividers used in the application for segmenting and analyzing data. Each divider entry includes metadata that specifies the associated data source, identifiers, and display characteristics.
+
+Each entry is indexed with the divider key.
+
+## Fields
+
+- `jsonName`: The associated JSON file name that contains the data for this divider.
+- `baseGeoJsonKey`: The primary key field for the GeoJSON data feature, used to reference spatial data.
+- `baseGeoJsonId`: The unique identifier field within the GeoJSON data for each feature.
+- `attributeCode`: The specific code for the attribute in the data, representing the type of information this divider provides.
+- `alias`: A user-friendly name or description for the attribute.
+- `legendSuffix`: Text appended to the legend for this attribute, describing the unit or category.
+- `filter`: Any filters applied to this attribute (an empty string indicates no filter is applied).
+
+---
+
+# `filters.json`
+
+The json is indexed by the filter code.
+
+  - **`alias`**: The user-friendly name or label of the filter.
+  - **`fWidget`**: The type of UI element used to interact with the filter (e.g., dropdown, checkboxes).
+  - **`fSelected`**: The default value(s) selected for this filter when the visualization is loaded.
+  - **`fOptions`**: An array of options that the filter provides for the user to select from.
+  - **`fOptionsJson`**: If the filter options are dynamically loaded, this specifies the JSON file from which to load the options.
+  - **`fOptionValue`**: The value used internally for the filter option.
+  - **`fOptionName`**: The display name for the filter option, shown to the user.
+  - **`fOptionSubAg`**: Sub-aggregation is grouping of filter options further via a select widget.
+  - **`subAgDisplayName`**: The label for the sub-aggregation widget.
+  - **`subAgSelected`**: Selected sub-aggregation options
+  - **`subAgOptions`**: Sub-aggregation options in a value/label format
+
+---
+
 # `scenarios.json`
 
 ## Overview
@@ -242,7 +269,7 @@ The `scenarios.json` is organized into four main sections:
 - **`trends`**: Lists the trends available for analysis within the app, including whether they should be displayed by default.
 - **`scenarios`**: Contains detailed information about each scenario, including the associated trends and scenario-specific settings.
 
-## Key Sections and Fields
+## Sections and Fields
 
 ### 1. `initial_select`
 This section specifies the scenario that is initially selected when the app starts.
