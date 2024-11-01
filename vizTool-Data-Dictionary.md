@@ -273,6 +273,7 @@ This section defines the different models available, each associated with specif
   - **`distMed`**: GeoJSON file for medium district boundaries.
   - **`distLrg`**: GeoJSON file for large district boundaries.
   - **`distSup`**: GeoJSON file for super district boundaries.
+- **`keys`**: A collection of JSON files for aggregating smaller geographies into larger ones. The format is a nested list with small geographies as keys and larger geographies as subitems.
 
 ### 3. `trends`
 This section defines the trends available for analysis. Each trend can be toggled on or off by default.
