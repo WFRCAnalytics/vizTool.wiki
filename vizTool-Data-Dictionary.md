@@ -3,28 +3,11 @@ This documentation provides a detailed overview of the key configuration files u
 
 # Contents
 - **[app.json](#appjson)**
-  - [Overview](#overview-1)
-  - [Structure](#structure-1)
-  - [Fields in templateSettings](#key-fields-in-templatesettings)
-  - [Usage](#usage-1)
 - **[attributes.json](#attributesjson)**
-  - [Overview](#overview-2)
-  - [Structure](#structure-2)
-  - [Fields and Sections](#key-fields-and-sections)
-  - [Example Renderers](#example-renderers)
-  - [Usage](#usage-2)
 - **[aggregators.json](#aggregatorsjson)**
-  - [Overview](#overview-3)
-  - [Structure](#structure-3)
-  - [Fields and Sections](#key-fields-and-sections-1)
-  - [Example Aggregators](#example-aggregators)
-  - [Usage](#usage-3)
+- **[dividers.json](#dividersjson)**
+- **[filters.json](#filtersjson)**
 - **[scenarios.json](#scenariosjson)**
-  - [Overview](#overview)
-  - [Structure](#structure)
-  - [Key Sections and Fields](#key-sections-and-fields)
-  - [Usage](#usage)
-
 ---
 
 This version keeps your original structure and explanations while incorporating the new elements of the `scenarios.json` file and using Markdown formatting for clarity.
