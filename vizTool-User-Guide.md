@@ -6,7 +6,7 @@ The vizTool is designed to help users explore and understand travel demand model
 
 The vizTool can be accessed in multiple ways for WF-TDM v9.1:
 
-- **Online Version**: WFRC hosts an online version with sample data, available here: <a href="https://wfrc.org/viztool-beta-wftdm-v9.1.0/" target="_blank">WFRC vizTool Beta v9.1.0</a>.
+- **Online Version**: WFRC hosts an online version with sample data, available here: <a href="https://wfrc.org/viztool-beta-wftdm-v9.1.0/" target="blank">WFRC vizTool Beta v9.1.0</a>.
 - **Model Copy**: A version of the vizTool is included within the WF-TDM model package.
 - **GitHub Repository**: Download the latest release from GitHub by following the release links.
 
