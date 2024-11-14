@@ -279,7 +279,7 @@ This section defines the different models available, each associated with specif
 This section defines the trends available for analysis. Each trend can be toggled on or off by default.
 
 - **`scnTrendCode`**: A unique code identifying the trend (e.g., `BRT` for Bus Rapid Transit).
-- **`displayName`**: The name of the trend as it will be displayed in the app’s UI.
+- **`alias`**: The name of the trend as it will be displayed in the app’s UI.
 - **`displayByDefault`**: A boolean value (`true` or `false`) indicating whether this trend should be displayed by default when the app loads.
 
 ### 4. `scenarios`
