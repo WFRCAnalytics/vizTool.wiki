@@ -1,17 +1,18 @@
-# Getting Started
+# Introduction
 
-## Installing the vizTool
+The vizTool is designed to help users explore and understand travel demand model (TDM) results by providing visualizations of various transportation metrics through maps and charts. Users can examine different data dimensions to support decision-making and explore the input data used in TDM calculations. With insights into travel behavior across geographies and transportation modes, the vizTool facilitates comparisons of information related to roadways, transit ridership, mode splits, socioeconomic factors, and access to jobs and households.
 
-There are a few ways to use the vizTool with wf-tdm v9.1:
+# Accessing the vizTool
 
-1. Use the copy including in the model
-2. Download from GitHub repository. Follow the release links to get the latest.
-3. Use WFRC's online versions. One of them with sample data is https://wfrc.org/viztool-beta-v910/
+The vizTool can be accessed in multiple ways for WF-TDM v9.1:
 
-You can also use with v9.0.x models. If you want to visualize older model data in the new vizTool, please contact Bill Hereth for customized instructions.
+- **Online Version**: WFRC hosts an online version with sample data, available here: [WFRC vizTool Beta v9.1.0](https://wfrc.org/viztool-beta-wftdm-v9.1.0/).
+- **Model Copy**: A version of the vizTool is included within the WF-TDM model package.
+- **GitHub Repository**: Download the latest release from GitHub by following the release links.
 
+The vizTool is also compatible with v9.0.x models with the help of a few scripts. To visualize older model data, please contact Bill Hereth for guidance.
 
-## Configuring the vizTool
+# Configuring the vizTool
 
 In the `config` folder, there are some easily customizable variables in the `app.json`:
 
