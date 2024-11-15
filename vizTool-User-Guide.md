@@ -41,9 +41,7 @@ The values in the three select widgets in the Scenario Selector are as defined i
 
 ![image](https://github.com/user-attachments/assets/8ac02829-87f0-46c4-9d72-dc7ccc2f77d3)
 
-1. `ModelVersion`
-2. `ScenarioGroup`
-3. `RunYear`
+![image](https://github.com/user-attachments/assets/0c91b858-104c-49e6-a359-3b59b09db205)
 
 
 # Configuring the vizTool
