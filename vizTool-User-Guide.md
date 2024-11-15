@@ -4,13 +4,44 @@ The vizTool is designed to help users explore and understand travel demand model
 
 # Accessing the vizTool
 
-The vizTool can be accessed in multiple ways for WF-TDM v9.1:
+The vizTool can be accessed in two ways for WF-TDM v9.1:
 
-- **Online Version**: WFRC hosts an online version with sample data, available here: <a href="https://wfrc.org/viztool-beta-wftdm-v9.1.0/" target="blank">WFRC vizTool Beta v9.1.0</a>.
 - **Model Copy**: A version of the vizTool is included within the WF-TDM model package.
 - **GitHub Repository**: Download the latest release from GitHub by following the release links.
 
 The vizTool is also compatible with v9.0.x models with the help of a few scripts. To visualize older model data, please contact Bill Hereth for guidance.
+
+# Demo Version
+
+WFRC hosts an online version with sample data, available here: <a href="https://wfrc.org/viztool-beta-wftdm-v9.1.0/" target="blank">WFRC vizTool Beta v9.1.0</a>.
+
+# Running vizTool via LocalHost
+
+A localhost is a means of using your own computer as a web server. You can run a localhost for the vizTool in multiple ways. Here are two options:
+
+1. Run the `_open.bat` file in the `Scenarios/.vizTool` subfolder. (Depending on networks security settings, sometimes this doesn't work)
+2. Run `_start-server-static.py` with your own python environment
+
+
+# Running vizTool on webserver
+
+Copying the entire contents of the `Scenarios/.vizTool` subfolder will allow you to run it on your own webserver.
+
+# Structure of App
+
+![image](https://github.com/user-attachments/assets/402660a2-6b3d-4c80-a549-f7b7068430e6)
+
+# Features of the App
+
+![image](https://github.com/user-attachments/assets/e5168e65-54fc-4bb1-92e8-8e24044cb744)
+
+# Scenario Selector
+
+The three select widgets in the Scenario Selector are 
+
+Model Version
+
+
 
 # Configuring the vizTool
 
@@ -24,5 +55,6 @@ In the `config` folder, there are some easily customizable variables in the `app
   * **on**: set to `true` if you want to the dialog on and `false` if you want it off
 
 For other settings, please visit the [Data Dictionary](https://github.com/WFRCAnalytics/vizTool/wiki/vizTool-Data-Dictionary)
+
 
 
