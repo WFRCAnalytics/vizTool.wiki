@@ -37,10 +37,11 @@ Copying the entire contents of the `Scenarios/.vizTool` subfolder will allow you
 
 # Scenario Selector
 
-The three select widgets in the Scenario Selector are 
+The values in the three select widgets in the Scenario Selector are as defined in your model control center
 
-Model Version
-
+1. `ModelVersion`
+2. `ScenarioGroup`
+3. `RunYear`
 
 
 # Configuring the vizTool
